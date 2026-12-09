@@ -1,4 +1,4 @@
-# knex-base
+# knex-base [![npm version](https://img.shields.io/npm/v/knex-base?logo=npm)](https://npmjs.com) [![npm total downloads](https://img.shields.io/npm/dt/knex-base?logo=npm)](https://npmjs.com)
 
 ORM modeled after [Rails][]' ActiveRecord and built on knex
 
